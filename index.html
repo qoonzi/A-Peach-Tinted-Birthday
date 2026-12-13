@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <span>A LITTLE DAY FOR YOU</span>
+    <span>Powered by Ann </span>
+</header>
+
+<main>
+
+    <!-- HALAMAN 1: SURAT -->
+    <section class="page active" id="page1">
+
+        <p class="eyebrow">A SPECIAL DELIVERY</p>
+
+        <h1>For the birthday<br><em></em></h1>
+
+        <p class="subtitle">
+            there is something for you.
+        </p>
+
+        <div class="envelope-container" id="openLetter">
+            <div class="envelope">
+                <div class="letter-peek">To: You ♡</div>
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+                <div class="wax">J</div>
+            </div>
+            <p class="hint">✦ Click the envelope to open ✦</p>
+        </div>
+
+         <div class="corner-photo">
+            <img src="jaehyun-1.jpg" alt="beautiful girl">
+            <span>PRETTY GIRL</span>
+        </div>
+
+
+
+        <!-- MODAL SURAT -->
+        <div class="letter-modal" id="letterModal">
+            <div class="letter-paper">
+
+                <button class="close" id="closeLetter">×</button>
+
+                <p class="eyebrow">A LETTER FOR YOU</p>
+
+                <h2>Dear birthday Mel,</h2>
+
+                <p>
+                    Today is a special day,
+                    because someone precious is
+                    growing a year older.
+                </p>
+
+                <p>
+                   May good things always find
+                    their way to you.
+                    Don’t forget to be happy, to rest,
+                    and to celebrate yourself.
+                </p>
+
+                <p>
+                        You deserve to have many
+                        beautiful things.
+                </p>
+
+                <p class="signature">
+                    With love, ♡
+                </p>
+
+                <button class="btn" id="toGame">
+                    Continue to the surprise →
+                </button>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- HALAMAN 2: GAME -->
+    <section class="page" id="page2">
+
+        <p class="eyebrow">A TINY CHALLENGE</p>
+
+        <h1>Unlock your<br><em>birthday wish.</em></h1>
+
+        <div class="game-card" id="gameCard">
+
+            <div class="game-header">
+                <span>♡ LITTLE JAEHYUN HUNT</span>
+                <span id="score">0 / 3</span>
+            </div>
+
+            <p>Tap three cards to find all the Jaehyuns.</p>
+
+            
+<div class="tiles">
+    <button class="tile">?</button>
+    <button class="tile">?</button>
+    <button class="tile">?</button>
+    <button class="tile">?</button>
+    <button class="tile">?</button>
+    <button class="tile">?</button>
+</div>
+
+
+            <p id="gameNote">Good luck, birthday! ♡</p>
+
+        </div>
+
+        <!-- UCAPAN ULANG TAHUN -->
+        <div class="wish-card hidden" id="wishCard">
+
+            <div class="wish-photo">
+                <img src="jaehyun-1.jpg" alt="prettygirl">
+            </div>
+
+            <p class="eyebrow">HAPPY BIRTHDAY</p>
+
+            <h2>Another year<br>of <em>you.</em></h2>
+
+            <p>
+               Happy birthday!
+
+                May this new year of your life always
+                surround you with love, health, peace,
+                and the opportunities to achieve all your dreams.
+
+                May your smile never run out of
+                reasons to appear.
+            </p>
+
+            <p class="signature">
+                You deserve the loveliest things. ♡
+            </p>
+
+            <button class="btn" id="toFlowers">
+                Claim the next reward →
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- HALAMAN 3: FOTO BUKET LILY -->
+<section class="page" id="page3">
+
+    <p class="eyebrow">A FLOWER FOR YOU</p>
+
+    <h1>Flowers that<br><em>say it softly.</em></h1>
+
+    <div class="lily-container">
+
+        <img
+            src="bunga2.png"
+            alt="Beautiful bouquet"
+            class="lily-photo"
+        >
+
+        <div class="flower-caption">
+            A little bouquet, just for you ♡
+        </div>
+
+    </div>
+
+    <p class="subtitle">
+        Because birthdays are best celebrated with flowers and smiles.
+    </p>
+
+    <button class="btn" id="toCoffee">
+        Claim the last reward →
+    </button>
+
+</section>
+
+    <!-- HALAMAN 4: VOUCHER KOPI -->
+    <section class="page" id="page4">
+
+        <p class="eyebrow">ONE LAST LITTLE GIFT</p>
+
+        <h1>A coffee date<br><em>is on me.</em></h1>
+
+        <div class="voucher">
+
+            <div class="voucher-top">
+                <span>THE LITTLE COFFEE CLUB</span>
+                <span>NO. 001 ♡</span>
+            </div>
+
+            <!-- FOTO KOPI -->
+    
+
+            <div class="voucher-body">
+
+                <p class="eyebrow">A GIFT FOR YOU</p>
+
+                <h2>One free<br><em>coffee treat.</em></h2>
+
+                <div class="voucher-code">
+                    765693104
+                </div>
+
+                <!-- QR CODE -->
+                <div class="qr-area">
+
+                    <img src="qr-voucher.png"
+                         alt="QR Code Voucher">
+
+                    <small>SCAN YOUR LITTLE SURPRISE</small>
+
+                </div>
+
+            </div>
+
+            <div class="voucher-bottom">
+                <span>VALID FOR ONE HAPPY DAY</span>
+                <span></span>Powered by Ann ♡</span>
+            </div>
+
+        </div>
+
+        <p class="final-note">
+            That's all for now. Happy birthday, once again! ♡
+        </p>
+
+        <button class="text-btn" id="restart">
+            ↺ Repeat from the beginning
+        </button>
+
+    </section>
+
+</main>
+
+<footer>
+    MADE WITH LOVE · A LITTLE BIRTHDAY WEBSITE
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
